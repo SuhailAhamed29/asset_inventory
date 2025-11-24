@@ -143,7 +143,7 @@ function AppLayout({ currentUser, onLogout, children }) {
           }}
         >
           <img
-    src="./public/anbu.png"
+    src="/anbu.png"
     alt="FARWAS"
     style={{ width: "100%", height: "100%", objectFit: "cover" }}
   />
