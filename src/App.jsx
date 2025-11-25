@@ -131,8 +131,8 @@ function AppLayout({ currentUser, onLogout, children }) {
         {/* If you added image, replace this block with your <img /> version */}
         <div
           style={{
-            width: 300,
-            height: 350,
+            width: 100,
+            height: 100,
             borderRadius: "50%",
             border: "2px solid #00c853",
             display: "flex",
@@ -142,11 +142,11 @@ function AppLayout({ currentUser, onLogout, children }) {
             textAlign: "center",
           }}
         >
-          <img
-    src="/anbu.png"
-    alt="FARWAS"
+          {/* <img
+    // src="/anbu.png"
+    alt=""
     style={{ width: "100%", height: "100%", objectFit: "cover" }}
-  />
+  /> */}
         </div>
       </div>
 
